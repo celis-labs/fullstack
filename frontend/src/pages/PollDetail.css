@@ -1,0 +1,472 @@
+/* PollDetail Page Styles */
+.poll-detail {
+  min-height: 100vh;
+  background: var(--bg-primary);
+  padding: 40px 20px;
+}
+
+.poll-detail-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: var(--bg-secondary);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.poll-loading {
+  text-align: center;
+  color: var(--text-primary);
+  font-size: 18px;
+  padding: 40px;
+}
+
+.poll-error {
+  background: rgba(244, 67, 54, 0.1);
+  color: var(--error);
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  border: 1px solid var(--error);
+}
+
+.poll-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.poll-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.poll-title {
+  color: var(--text-primary);
+  margin-bottom: 16px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.poll-description {
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.poll-info {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  color: var(--text-tertiary);
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+/* Voting Section */
+.voting-section {
+  margin-bottom: 32px;
+}
+
+.section-title {
+  color: var(--text-primary);
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.question-block {
+  margin-bottom: 24px;
+  padding: 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: var(--bg-secondary);
+}
+
+.question-text {
+  margin: 0 0 12px 0;
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.answers-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.option-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.2s ease;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.option-label:hover {
+  border-color: var(--accent-primary);
+  background: var(--bg-tertiary);
+}
+
+.option-label input {
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent-primary);
+}
+
+.text-answer {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
+.text-answer:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.vote-button {
+  flex: 1;
+  min-width: 150px;
+}
+
+.btn-disabled {
+  opacity: 0.6 !important;
+  cursor: not-allowed !important;
+}
+
+/* Results Section */
+.results-section {
+  margin-bottom: 32px;
+}
+
+.total-votes {
+  font-size: 16px;
+  color: var(--text-secondary);
+  margin-bottom: 24px;
+}
+
+.result-item {
+  margin-bottom: 24px;
+}
+
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.result-text {
+  font-size: 16px;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.voted-mark {
+  color: var(--success);
+  font-weight: 600;
+}
+
+.result-stats {
+  font-size: 14px;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.progress-bar {
+  height: 24px;
+  background: var(--bg-tertiary);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  transition: width 0.5s ease;
+  background: var(--accent-primary);
+}
+
+.progress-fill.voted {
+  background: var(--success);
+}
+
+.poll-meta-footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-color);
+}
+
+.poll-meta-item {
+  display: block;
+  margin-top: 8px;
+}
+
+.btn-status-inactive {
+  background: var(--success);
+}
+
+.btn-status-active {
+  background: var(--error);
+}
+
+/* Question Results */
+.question-result {
+  margin-bottom: 32px;
+  padding: 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: var(--bg-secondary);
+}
+
+.question-result-title {
+  margin: 0 0 16px 0;
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.text-answers {
+  margin-top: 12px;
+}
+
+.text-answer-item {
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-style: italic;
+  color: var(--text-secondary);
+}
+
+.answers-results {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Share Section */
+.share-link-container {
+  margin-bottom: 20px;
+  padding: 16px;
+  background: var(--bg-secondary);
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+
+.share-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.share-link-text {
+  flex: 1;
+  padding: 8px 12px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 14px;
+  word-break: break-all;
+  color: var(--text-primary);
+}
+
+.share-hint {
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+/* Votes Details */
+.votes-details-section {
+  margin-bottom: 32px;
+}
+
+.statistics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.statistic-item {
+  padding: 16px;
+  background: var(--bg-secondary);
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid var(--border-color);
+}
+
+.statistic-value {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: var(--accent-primary);
+}
+
+.statistic-label {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.voters-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.voter-card {
+  padding: 16px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.voter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.voter-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.voter-email {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.voter-time {
+  color: var(--text-tertiary);
+  font-size: 12px;
+}
+
+.voter-answers {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.voter-answer {
+  padding: 8px;
+  background: var(--bg-tertiary);
+  border-radius: 4px;
+  border: 1px solid var(--border-color);
+}
+
+.voter-question-text {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.voter-answer-text {
+  font-size: 14px;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.voter-ip {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-color);
+  color: var(--text-tertiary);
+  font-size: 12px;
+}
+
+/* Success Message */
+.success-message {
+  text-align: center;
+  padding: 40px 20px;
+  margin: 20px 0;
+  background: var(--bg-secondary);
+  border-radius: 12px;
+  border: 2px solid var(--success);
+  animation: fadeIn 0.3s ease-out;
+}
+
+.success-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px;
+  background: var(--success);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  color: white;
+  font-weight: bold;
+}
+
+.success-title {
+  margin: 0 0 12px 0;
+  color: var(--success);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.success-text {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 16px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

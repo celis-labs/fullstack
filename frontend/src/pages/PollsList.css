@@ -1,0 +1,311 @@
+/* PollsList Page Styles */
+.polls-list-container {
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+.polls-list-header {
+  background: var(--bg-secondary);
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.polls-list-header-title {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.polls-list-header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.polls-list-username {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.polls-list-logout-button {
+  padding: 8px 16px;
+  background: var(--btn-default);
+  color: var(--text-primary);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.polls-list-logout-button:hover {
+  background: var(--btn-hover);
+  transform: translateY(-1px);
+}
+
+.polls-list-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.polls-list-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.polls-list-filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.polls-list-filter-button {
+  padding: 10px 20px;
+  background: var(--btn-default);
+  color: var(--text-primary);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.polls-list-filter-button:hover {
+  background: var(--btn-hover);
+}
+
+.polls-list-filter-button.active {
+  background: var(--accent-primary);
+  box-shadow: 0 4px 12px rgba(235, 93, 70, 0.3);
+}
+
+.polls-list-create-button {
+  padding: 12px 24px;
+  background: var(--accent-primary);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(235, 93, 70, 0.3);
+  display: inline-block;
+}
+
+.polls-list-create-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(235, 93, 70, 0.4);
+}
+
+.polls-list-loading {
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 18px;
+  padding: 40px;
+}
+
+.polls-list-error {
+  text-align: center;
+  color: var(--error);
+  font-size: 16px;
+  padding: 20px;
+  background: rgba(244, 67, 54, 0.1);
+  border-radius: 8px;
+  border: 1px solid var(--error);
+}
+
+.polls-list-empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-secondary);
+  background: var(--bg-secondary);
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+}
+
+.polls-list-create-first-button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: var(--accent-primary);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(235, 93, 70, 0.3);
+}
+
+.polls-list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 24px;
+}
+
+.polls-list-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  padding: 24px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.polls-list-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  transform: translateY(-4px);
+  border-color: var(--accent-primary);
+}
+
+.polls-list-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  gap: 12px;
+}
+
+.polls-list-card-title {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 18px;
+  font-weight: 600;
+  flex: 1;
+}
+
+.polls-list-badge-active {
+  padding: 4px 12px;
+  background: var(--success);
+  color: white;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.polls-list-badge-inactive {
+  padding: 4px 12px;
+  background: var(--btn-default);
+  color: var(--text-secondary);
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.polls-list-card-description {
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.polls-list-card-info {
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+  color: var(--text-tertiary);
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.polls-list-card-footer {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-color);
+  margin-bottom: 16px;
+}
+
+.polls-list-card-author {
+  color: var(--text-tertiary);
+  font-size: 12px;
+}
+
+.polls-list-card-date {
+  color: var(--text-tertiary);
+  font-size: 12px;
+}
+
+.polls-list-card-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.polls-list-action-button {
+  flex: 1;
+  min-width: 100px;
+  padding: 12px;
+  background: var(--btn-default);
+  color: var(--text-primary);
+  text-decoration: none;
+  text-align: center;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.polls-list-action-button:hover {
+  background: var(--accent-primary);
+  color: white;
+  border-color: var(--accent-primary);
+  transform: translateY(-2px);
+}
+
+.polls-list-delete-button {
+  padding: 12px 16px;
+  background: var(--btn-default);
+  color: var(--error);
+  border: 1px solid var(--error);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.polls-list-delete-button:hover {
+  background: var(--error);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.polls-list-share-button {
+  padding: 12px 16px;
+  background: var(--btn-default);
+  color: var(--info);
+  border: 1px solid var(--info);
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.polls-list-share-button:hover {
+  background: var(--info);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.polls-list-share-button.copied {
+  background: var(--success);
+  color: white;
+  border-color: var(--success);
+}
