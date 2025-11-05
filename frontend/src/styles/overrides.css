@@ -1,0 +1,45 @@
+/* Глобальные переопределения для всех инпутов, кнопок и карточек */
+
+/* Все карточки получают тёмный фон */
+[style*="background: 'white'"],
+[style*="background: white"],
+div[style*="background:white"] {
+  background: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Все градиенты заменяются на акцентный цвет */
+button[style*="linear-gradient"],
+a[style*="linear-gradient"],
+div[style*="linear-gradient"] {
+  background: var(--accent-primary) !important;
+  box-shadow: var(--shadow-glow) !important;
+}
+
+/* Все границы становятся тёмными */
+[style*="border: '2px solid #e0e0e0'"],
+[style*="border: '1px solid #eee'"],
+[style*="borderTop: '1px solid #eee'"],
+[style*="borderBottom: '1px solid #eee'"] {
+  border-color: var(--border-color) !important;
+}
+
+/* Hover эффекты для карточек */
+div[class*="pollCard"]:hover,
+div[style*="background: 'white'"]:hover {
+  border-color: var(--border-hover) !important;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md) !important;
+}
+
+/* Hover для кнопок */
+button:hover:not(:disabled),
+a[style*="background"]:hover {
+  filter: brightness(1.1);
+  transform: translateY(-2px);
+}
+
+button:active:not(:disabled),
+a[style*="background"]:active {
+  transform: translateY(0);
+}
